@@ -1,0 +1,174 @@
+/*FONDO GENERAL*/
+body {
+    background-image: url(imagenes/fondo.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/*MENÚ SUPERIOR*/
+nav {
+    background-color: #ffffff;
+    padding: 12px 20px;
+    border-bottom: 2px solid #aad2f7;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* LOGO */
+nav .logo img {
+    height: 55px;  
+    width: auto;
+}
+
+/* ITEMS DEL MENÚ */
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #004d99;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/*FORMULARIO*/
+.form-contenedor {
+    width: 85%;
+    max-width: 950px;
+    margin: 40px auto; 
+    padding: 35px;
+
+  
+    background-color: #ffffff;
+
+    border: 1px solid #aad2f7;
+    border-radius: 12px;
+    box-shadow: 0 3px 14px rgba(0,0,0,0.10);
+}
+
+/* TÍTULO */
+.form-contenedor h2 {
+    text-align: center;
+    color: #004d99;
+    margin-bottom: 25px;
+    font-size: 30px;
+}
+
+/* GRID DEL FORMULARIO */
+form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+/* LABELS */
+.grupo label,
+.grupo-full label {
+    font-weight: bold;
+    color: #000000;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+/* ICONOS */
+.icono {
+    font-size: 18px;
+}
+
+/* CAMPOS */
+input[type="text"], 
+input[type="email"], 
+textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #aad2f7;
+    border-radius: 8px;
+    font-size: 16px;
+    background-color: #f0faff;
+    outline: none;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus {
+    border-color: #004d99;
+}
+
+/* CAMPO COMPLETO */
+.grupo-full {
+    grid-column: 1 / 3;
+}
+
+/* BOTÓN */
+.btn {
+    grid-column: 1 / 3;
+    padding: 14px;
+    background-color: #ffc700;
+    color: #333333;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #e0b200;
+}
+
+/*PIE DE PÁGINA*/
+footer {
+    background-color: #ffffff;
+    margin-top: 40px;
+    padding: 25px;
+    border-top: 2px solid #aad2f7;
+    text-align: center;
+}
+
+/* LINKS INSTAGRAM */
+.footer-top a {
+    color: #004d99;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.footer-top a:hover {
+    text-decoration: underline;
+}
+
+/* COPYRIGHT */
+.footer-copy {
+    margin-top: 12px;
+    font-size: 14px;
+    color: #004d99;
+}
+
+
+/*RESPONSIVE PARA CELULAR*/
+@media (max-width: 768px) {
+    form {
+        width: 90%;
+        padding: 10px;
+    }
+
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .logo {
+        width: 120px;
+    }
+}
+

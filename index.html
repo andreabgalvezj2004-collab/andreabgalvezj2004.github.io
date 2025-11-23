@@ -1,0 +1,155 @@
+<!DOCTYPE html> 
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turismo Colón | Las Costas del Tesoro - Panamá</title>
+    <meta name="description" content="Sitio Web Turístico de la Provinvia de Colón, Panamá"> 
+    <meta name="author" content="Turismo de Colón.">
+
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <nav>
+        <img src="imagenes/logo.jpg" alt="Logo de Colón">
+        <ul>
+               <li><a href="index.html">Inicio</a></li>
+               <li><a href="lugares.html">Lugares Turísticos</a></li>
+               <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav> 
+    
+    <h1>Las Costas del Tesoro</h1>
+
+    <div class="slideshow-container">
+        <div class="mySlides fade">
+            <img src="imagenes/slider.1.jpg" style="width: 100%">
+        </div>
+        <div class="mySlides fade">
+            <img src="imagenes/slider.2.jpg" style="width: 100%">
+        </div>
+        <div class="mySlides fade">
+            <img src="imagenes/slider.3.jpg" style="width: 100%">
+        </div>
+        <div class="mySlides fade">
+            <img src="imagenes/slider.4.jpg" style="width: 100%">
+        </div>
+    </div>
+
+    <div style="text-align: center;">
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+    </div>
+
+    <div class="Bienvenida">
+        <h2 style="text-align: center;">Historia</h2>
+        <p style="text-align: justify; font-size: 20px;"><i>
+            ¡Bienvenidos a la encantadora Provincia de Colón, la puerta del Caribe Panameño!
+            Un lugar lleno de historia, cultura, gastronomia y paisajes que enamoran. 
+            Ubicada en la costa norte de Panamá. La provincia también alberga sitios históricos 
+            que narran la la evolución del país y su conexión con el mundo.
+        </i></p>
+    </div>
+
+    <h3 style="text-align: center;">¡Esta provincia te recibe con los brazos abiertos!</h3>
+
+    <div class="secciones">
+        <div class="card" id="playas">
+            <img src="imagenes/Playa.png" alt="Playas de Colón">
+            <h3>Playas</h3>
+            <p>Descubre las hermosas playas de Colón.</p>
+            <a href="lugares.html#playas"><button>Ver más</button></a>
+        </div>
+
+        <div class="card" id="ruinas y cultura">
+            <img src="imagenes/ruinas y cultura.jpg" alt="Sitios Históricos de Colón">
+            <h3>Ruinas y Cultura</h3>
+            <p>Explora los sitios históricos de Colón.</p>
+            <a href="lugares.html#ruinas y cultura"><button>Ver más</button></a>
+        </div>
+
+        <div class="card" id="gastronomia">
+            <img src="imagenes/Gastronomía.png" alt="Gastronomía de Colón">
+            <h3>Gastronomía</h3>
+            <p>Prueba la deliciosas comidad de Colón.</p>
+            <a href="lugares.html#gastronomia"><button>Ver más</button></a>
+        </div>
+
+        <div class="card" id="alojamiento">
+            <img src="imagenes/Alojamiento.png" alt="Alojamiento en Colón">
+            <h3>Alojamiento</h3>
+            <p>Encuentra el lugar perfecto para hospedarte en Colón.</p>
+            <a href="lugares.html#alojamiento"><button>Ver más</button></a>
+        </div>
+    </div>
+
+<script>
+    let slideIndex = 0;
+    showSlides();
+
+    function showSlides() {
+        let slides = document.getElementsByClassName("mySlides");
+        let dots = document.getElementsByClassName("dot");
+
+        for (let i = 0; i < slides.length; i++) {
+            slides[i].style.display = "none";
+        }
+
+        slideIndex++;
+
+        if (slideIndex > slides.length) {
+            slideIndex = 1;
+        }
+
+        for (let i = 0; i < dots.length; i++) {
+            dots[i].className = dots[i].className.replace(" active", "");
+        }
+
+        slides[slideIndex - 1].style.display = "block";
+        dots[slideIndex - 1].className += " active";
+
+        setTimeout(showSlides, 3500);
+    }
+</script>
+
+
+<footer>
+
+    <div class="footer-top">
+        <p>
+            <i class="fa-brands fa-instagram"></i>
+            <a href="https://www.instagram.com/andreaglvz?igsh=Y3ByY3Rlc214emtr" target="_blank">
+                Instagram.com/andreaglvz
+            </a>
+            &nbsp;|&nbsp;
+
+            <i class="fa-brands fa-instagram"></i>
+            <a href="https://www.instagram.com/mla.lg10?igsh=MWI3NWN2MnlhcjdiMg==" target="_blank">
+                Instagram.com/mla.lg10
+            </a>
+            &nbsp;|&nbsp;
+
+            <a href="#">Política de Privacidad</a>
+            &nbsp;|&nbsp;
+
+            <a href="https://es.tourismpanama.com/" target="_blank">Visita la página Turismo Panamá</a>
+        </p>
+    </div>
+
+    <p class="footer-copy">
+        © 2025 Las Cosas del Tesoro | Provincia de Colón - Panamá
+    </p>
+
+</footer>
+
+
+<script src="https://kit.fontawesome.com/a2e0e6ad55.js" crossorigin="anonymous"></script>
+
+</body>
+</html>
